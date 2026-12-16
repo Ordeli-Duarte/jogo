@@ -1,0 +1,75 @@
+{
+  "_help": "Each item may have 'unlock': a gym id. The item only shows (and can be bought) after that badge is won. Gym ids are in gyms.json.",
+  "Verdemar": {
+    "clerk": "Vendedora Musgo",
+    "items": [
+      {"id": "ball", "name": "Pokébola", "price": 200},
+      {"id": "potion", "name": "Poção", "price": 300},
+      {"id": "antidote", "name": "Antídoto", "price": 100},
+      {"id": "repel", "name": "Repelente", "price": 350}
+    ]
+  },
+  "Monte Brisa": {
+    "clerk": "Mercador Vento",
+    "items": [
+      {"id": "ball", "name": "Pokébola", "price": 200},
+      {"id": "great_ball", "name": "Great Ball", "price": 600, "unlock": "verdemar"},
+      {"id": "super_potion", "name": "Super Poção", "price": 700, "unlock": "verdemar"},
+      {"id": "rock_pick", "name": "Picareta de Pedra", "price": 400}
+    ]
+  },
+  "Ilha Clara": {
+    "clerk": "Marinheira Clara",
+    "items": [
+      {"id": "ball", "name": "Pokébola", "price": 200},
+      {"id": "dive_ball", "name": "Dive Ball", "price": 800, "unlock": "pico"},
+      {"id": "fishing_rod", "name": "Vara de Pesca", "price": 500},
+      {"id": "potion", "name": "Poção", "price": 300}
+    ]
+  },
+  "Vale Sereno": {
+    "clerk": "Florista Serra",
+    "items": [
+      {"id": "super_potion", "name": "Super Poção", "price": 700, "unlock": "verdemar"},
+      {"id": "calm_incense", "name": "Incenso Calmo", "price": 450, "unlock": "clara"},
+      {"id": "honey", "name": "Mel", "price": 250},
+      {"id": "antidote", "name": "Antídoto", "price": 100}
+    ]
+  },
+  "Deserto Brasa": {
+    "clerk": "Caravaneiro Brasa",
+    "items": [
+      {"id": "great_ball", "name": "Great Ball", "price": 600, "unlock": "verdemar"},
+      {"id": "water_canteen", "name": "Cantil", "price": 300},
+      {"id": "sand_charm", "name": "Amuleto de Areia", "price": 900, "unlock": "serra"},
+      {"id": "repel", "name": "Repelente", "price": 350}
+    ]
+  },
+  "Ilha Gelo": {
+    "clerk": "Comerciante Neve",
+    "items": [
+      {"id": "ice_pick", "name": "Picareta de Gelo", "price": 800, "unlock": "brasa"},
+      {"id": "warm_coat", "name": "Casaco Quente", "price": 400},
+      {"id": "super_potion", "name": "Super Poção", "price": 700, "unlock": "verdemar"},
+      {"id": "antidote", "name": "Antídoto", "price": 100}
+    ]
+  },
+  "Arquipelago Sol": {
+    "clerk": "Vendedor Sol",
+    "items": [
+      {"id": "solar_ball", "name": "Solar Ball", "price": 1000, "unlock": "gelo"},
+      {"id": "dive_ball", "name": "Dive Ball", "price": 800, "unlock": "pico"},
+      {"id": "sun_lotion", "name": "Loção Solar", "price": 200},
+      {"id": "potion", "name": "Poção", "price": 300}
+    ]
+  },
+  "Ilha Vulcao": {
+    "clerk": "Ferreiro Cinza",
+    "items": [
+      {"id": "ultra_ball", "name": "Ultra Ball", "price": 1200, "unlock": "sol"},
+      {"id": "fire_stone", "name": "Pedra de Fogo", "price": 1500, "unlock": "brasa"},
+      {"id": "heat_rock", "name": "Pedra Quente", "price": 600},
+      {"id": "super_potion", "name": "Super Poção", "price": 700, "unlock": "verdemar"}
+    ]
+  }
+}

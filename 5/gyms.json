@@ -1,0 +1,35 @@
+{
+  "_help": "Gyms are in story order. 'requires' is the gym id that must be won first (null = open from the start). Battles are a placeholder until the battle system exists.",
+  "Verdemar": {
+    "id": "verdemar", "order": 1, "requires": null, "leader": "Líder Musgo", "type": "grass",
+    "lines": ["Você chegou até aqui? Então mostre o que sabe.", "Nossa floresta é difícil de vencer.", "Muito bem! Leve esta insígnia."]
+  },
+  "Monte Brisa": {
+    "id": "pico", "order": 2, "requires": "verdemar", "leader": "Líder Vento", "type": "rock",
+    "lines": ["O vento aqui nunca para.", "Firme o pé e mostre sua força.", "Você aguentou a ventania. Pegue a insígnia."]
+  },
+  "Ilha Clara": {
+    "id": "clara", "order": 3, "requires": "pico", "leader": "Líder Maré", "type": "water",
+    "lines": ["A maré chegou para você.", "Nada de se afogar agora!", "Você nadou bem. Esta é sua insígnia."]
+  },
+  "Vale Sereno": {
+    "id": "serra", "order": 4, "requires": "clara", "leader": "Líder Sereno", "type": "bug",
+    "lines": ["Silêncio. Respire antes de lutar.", "Cada passo tem seu lugar.", "Paz nas suas batalhas. Leve a insígnia."]
+  },
+  "Deserto Brasa": {
+    "id": "brasa", "order": 5, "requires": "serra", "leader": "Líder Brasa", "type": "fire",
+    "lines": ["O calor aqui não perdoa fraqueza.", "Venha, e não reclame do sol.", "Você suou, mas venceu. Insígnia sua."]
+  },
+  "Ilha Gelo": {
+    "id": "gelo", "order": 6, "requires": "brasa", "leader": "Líder Neve", "type": "ice",
+    "lines": ["O frio vai testar você.", "Não congele antes do fim.", "Gelo derretido, insígnia entregue."]
+  },
+  "Arquipelago Sol": {
+    "id": "sol", "order": 7, "requires": "gelo", "leader": "Líder Sol", "type": "electric",
+    "lines": ["Aqui o sol brilha forte.", "Mostre sua energia!", "Brilhante! Pegue sua insígnia."]
+  },
+  "Ilha Vulcao": {
+    "id": "cinza", "order": 8, "requires": "sol", "leader": "Líder Cinza", "type": "fire",
+    "lines": ["Este é o último desafio. Esquente os motores.", "Nada de se render no vulcão!", "Você venceu o vulcão. Insígnia final."]
+  }
+}

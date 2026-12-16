@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Godot cache and imports
+game/.godot/
+game/.import/
+*.import
+
+# Generated copy of data/ for Godot (setup.py recreates it)
+game/data/
+
+# Downloaded tools (Godot editor, templates) and build output
+tools/
+builds/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets (keystores, passwords)
+.env
+*.keystore
+*.jks

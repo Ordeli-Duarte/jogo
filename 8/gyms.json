@@ -1,0 +1,43 @@
+{
+  "_help": "Gyms are in story order. 'requires' is the gym id that must be won first (null = open). 'team' is the leader's Pokémon: species name as in pokemon.json, and level.",
+  "Verdemar": {
+    "id": "verdemar", "order": 1, "requires": null, "leader": "Líder Musgo", "type": "grass",
+    "lines": ["Você chegou até aqui? Então mostre o que sabe.", "Nossa floresta é difícil de vencer."],
+    "team": [{"species": "oddish", "level": 12}, {"species": "bellsprout", "level": 14}]
+  },
+  "Monte Brisa": {
+    "id": "pico", "order": 2, "requires": "verdemar", "leader": "Líder Vento", "type": "rock",
+    "lines": ["O vento aqui nunca para.", "Firme o pé e mostre sua força."],
+    "team": [{"species": "geodude", "level": 15}, {"species": "onix", "level": 16}]
+  },
+  "Ilha Clara": {
+    "id": "clara", "order": 3, "requires": "pico", "leader": "Líder Maré", "type": "water",
+    "lines": ["A maré chegou para você.", "Nada de se afogar agora!"],
+    "team": [{"species": "poliwag", "level": 16}, {"species": "magikarp", "level": 18}]
+  },
+  "Vale Sereno": {
+    "id": "serra", "order": 4, "requires": "clara", "leader": "Líder Sereno", "type": "bug",
+    "lines": ["Silêncio. Respire antes de lutar.", "Cada passo tem seu lugar."],
+    "team": [{"species": "paras", "level": 19}, {"species": "venonat", "level": 20}]
+  },
+  "Deserto Brasa": {
+    "id": "brasa", "order": 5, "requires": "serra", "leader": "Líder Brasa", "type": "fire",
+    "lines": ["O calor aqui não perdoa fraqueza.", "Venha, e não reclame do sol."],
+    "team": [{"species": "vulpix", "level": 22}, {"species": "growlithe", "level": 23}]
+  },
+  "Ilha Gelo": {
+    "id": "gelo", "order": 6, "requires": "brasa", "leader": "Líder Neve", "type": "ice",
+    "lines": ["O frio vai testar você.", "Não congele antes do fim."],
+    "team": [{"species": "sneasel", "level": 24}, {"species": "snorunt", "level": 25}]
+  },
+  "Arquipelago Sol": {
+    "id": "sol", "order": 7, "requires": "gelo", "leader": "Líder Sol", "type": "electric",
+    "lines": ["Aqui o sol brilha forte.", "Mostre sua energia!"],
+    "team": [{"species": "pikachu", "level": 26}, {"species": "magnemite", "level": 27}]
+  },
+  "Ilha Vulcao": {
+    "id": "cinza", "order": 8, "requires": "sol", "leader": "Líder Cinza", "type": "fire",
+    "lines": ["Este é o último desafio. Esquente os motores.", "Nada de se render no vulcão!"],
+    "team": [{"species": "ponyta", "level": 30}, {"species": "magmar", "level": 32}]
+  }
+}
